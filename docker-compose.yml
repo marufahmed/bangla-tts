@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  bangla-tts:
+    build: .
+    container_name: bangla-tts
+    volumes:
+      # Mount models directory to persist model files
+      - ./models:/app/models
+      # Mount logs directory to access generated audio files
+      - ./logs:/app/logs
+    environment:
+      - PHONEMIZER_ESPEAK_LIBRARY=/usr/lib/x86_64-linux-gnu/libespeak-ng.so
+    # Run in CPU mode (no GPU required)
+    # If you have GPU support, uncomment the following:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]

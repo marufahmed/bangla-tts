@@ -1,0 +1,47 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model files (download separately or mount as volume)
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and outputs
+logs/
+*.wav
+*.mp3
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Documentation
+*.md
+README.md
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+test_*.py
+
+# Other
+*.log
+.env
